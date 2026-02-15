@@ -1,0 +1,73 @@
+{
+  "animals": [
+    {
+      "id": 1,
+      "name": "Dog",
+      "priceUSD": 100,
+      "priceGEL": 330,
+      "description": "Friendly and loyal dog",
+      "isPopular": true,
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "name": "Cat",
+      "priceUSD": 80,
+      "priceGEL": 264,
+      "description": "Cute domestic cat",
+      "isPopular": true,
+      "stock": 15
+    },
+    {
+      "id": 3,
+      "name": "Parrot",
+      "priceUSD": 50,
+      "priceGEL": 165,
+      "description": "Colorful talking parrot",
+      "isPopular": false,
+      "stock": 5
+    },
+    {
+      "id": 4,
+      "name": "Rabbit",
+      "priceUSD": 40,
+      "priceGEL": 132,
+      "description": "Soft and gentle rabbit",
+      "isPopular": false,
+      "stock": 8
+    },
+    {
+      "id": 5,
+      "name": "Goldfish",
+      "priceUSD": 10,
+      "priceGEL": 33,
+      "description": "Beautiful small goldfish",
+      "isPopular": true,
+      "stock": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "title": "Mammals",
+      "description": "Warm-blooded animals"
+    },
+    {
+      "id": 2,
+      "title": "Birds",
+      "description": "Animals with feathers and wings"
+    },
+    {
+      "id": 3,
+      "title": "Fish",
+      "description": "Animals living in water"
+    }
+  ],
+  "animals_with_categories": [
+    { "id": 1, "animal_id": 1, "category_id": 1 },
+    { "id": 2, "animal_id": 2, "category_id": 1 },
+    { "id": 3, "animal_id": 3, "category_id": 2 },
+    { "id": 4, "animal_id": 4, "category_id": 1 },
+    { "id": 5, "animal_id": 5, "category_id": 3 }
+  ]
+}
